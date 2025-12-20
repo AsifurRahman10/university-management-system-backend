@@ -49,7 +49,9 @@ const studentSchema = new Schema<TStudent>({
     type: String,
   },
   admissionSemester: {
-    type: String,
+    type: Schema.Types.ObjectId,
+    ref: 'AcademicSemester',
+    required: true,
   },
   deleteAt: {
     type: String,

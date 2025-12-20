@@ -4,7 +4,7 @@ export type TStudent = {
   id: string
   user: Types.ObjectId
   name: string
-  gender: 'Male' | 'female'
+  gender: 'male' | 'female'
   dateOfBirth: string
   email: string
   contactNo: number
@@ -14,6 +14,6 @@ export type TStudent = {
   guardian: string
   localGuardian: string
   profileImage: string
-  admissionSemester: string
+  admissionSemester: Types.ObjectId
   deleteAt: string
 }
